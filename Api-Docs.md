@@ -3,7 +3,7 @@
 ## Database Schema Design
 
 `<Database Schema pasted below>`
-
+![schema](https://github.com/user-attachments/assets/2efc46c6-d5d9-4441-afe2-bfc728775946)
 
 ## API Documentation
 
@@ -19,7 +19,7 @@ All endpoints that require a current user to be logged in.
   * Headers:
     * Content-Type: application/json
   * Body:
-![schema](https://github.com/user-attachments/assets/2efc46c6-d5d9-4441-afe2-bfc728775946)
+
 
 
     ```json
