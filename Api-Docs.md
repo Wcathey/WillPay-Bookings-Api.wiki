@@ -4,7 +4,6 @@
 
 `<Database Schema pasted below>`
 
-![alt text](schema.png)
 
 ## API Documentation
 
