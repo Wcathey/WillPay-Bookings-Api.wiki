@@ -21,14 +21,23 @@ TABLE spots {
   price FLOAT
   createdAt DATE
   updatedAt DATE
-  previewImage STRING
+  
 }
 
 TABLE SpotImages {
   id INTEGER PK
+  spotId INTEGER
   url STRING
   preview BOOLEAN
 }
+
+TABLE ReviewImages {
+ id INTEGER PK
+ reviewId INTEGER
+ url STRING
+ preview BOOLEAN
+}
+
 
 TABLE reviews {
   id INTEGER PK
@@ -52,7 +61,8 @@ TABLE bookings {
 }
 
 Ref: users.id < spots.ownerId
-Ref: spots.previewImage < SpotImages.url
+Ref: SpotImages.spotId < spots.id
+Ref: ReviewImages.reviewId < reviews.id
 Ref: reviews.userId < users.id
 Ref: reviews.spotId < spots.id
 Ref: bookings.spotId < spots.id
