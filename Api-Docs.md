@@ -3,7 +3,8 @@
 ## Database Schema Design
 
 `<Database Schema pasted below>`
-![schema](https://github.com/user-attachments/assets/2efc46c6-d5d9-4441-afe2-bfc728775946)
+![air-bnb-db-schema](https://github.com/user-attachments/assets/b57184d1-584f-41c7-baff-13bf28dbd643)
+
 
 ## API Documentation
 
