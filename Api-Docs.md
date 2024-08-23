@@ -500,7 +500,7 @@ Updates and returns an existing spot.
 * Require Authentication: true
 * Require proper authorization: Spot must belong to the current user
 * Request
-  * Method: POST
+  * Method: PUT
   * Route path: /api/spots/:id
   * Headers:
     * Content-Type: application/json
@@ -586,8 +586,8 @@ Deletes an existing spot.
 * Require Authentication: true
 * Require proper authorization: Spot must belong to the current user
 * Request
-  * Method: POST
-  * Route path: /api/spots/:id/delete
+  * Method: DELETE
+  * Route path: /api/spots/:id/
   * Body: none
 
 * Successful Response
@@ -868,7 +868,7 @@ Update and return an existing review.
 * Require Authentication: true
 * Require proper authorization: Review must belong to the current user
 * Request
-  * Method: POST
+  * Method: PUT
   * Route path: /api/reviews/:id
   * Headers:
     * Content-Type: application/json
@@ -934,8 +934,8 @@ Delete an existing review.
 * Require Authentication: true
 * Require proper authorization: Review must belong to the current user
 * Request
-  * Method: POST
-  * Route path: /api/reviews/:id/delete
+  * Method: DELETE
+  * Route path: /api/reviews/:id
   * Body: none
 
 * Successful Response
@@ -1165,7 +1165,7 @@ Update and return an existing booking.
 * Require Authentication: true
 * Require proper authorization: Booking must belong to the current user
 * Request
-  * Method: POST
+  * Method: PUT
   * Route path: /api/bookings/:id
   * Headers:
     * Content-Type: application/json
@@ -1260,8 +1260,8 @@ Delete an existing booking.
 * Require proper authorization: Booking must belong to the current user or the
   Spot must belong to the current user
 * Request
-  * Method: POST
-  * Route path: /api/bookings/:id/delete
+  * Method: DELETE
+  * Route path: /api/bookings/:id
   * Body: none
 
 * Successful Response
@@ -1309,8 +1309,8 @@ Delete an existing image for a Spot.
 * Require Authentication: true
 * Require proper authorization: Spot must belong to the current user
 * Request
-  * Method: POST
-  * Route path: /api/spots/images/:id/delete
+  * Method: DELETE
+  * Route path: /api/spots/images/:id
   * Body: none
 
 * Successful Response
@@ -1344,8 +1344,8 @@ Delete an existing image for a Review.
 * Require Authentication: true
 * Require proper authorization: Review must belong to the current user
 * Request
-  * Method: POST
-  * Route path: /api/reviews/:id/images/:id/delete
+  * Method: DELETE
+  * Route path: /api/reviews/images/:id
   * Body: none
 
 * Successful Response
